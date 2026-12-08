@@ -9,48 +9,6 @@ proxies:
   sni: 130.49.179.132
   tls: false
   type: hysteria2
-- name: 🇫🇷FR_1|1.8MB/s
-  password: dongtaiwang.com
-  port: 23550
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇷FR_2|2.1MB/s
-  network: ws
-  port: '443'
-  server: presstv.com
-  servername: d3cpw53jfl2hkb.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d3cpw53jfl2hkb.cloudfront.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-  name: 🇫🇷FR_3|1.4MB/s
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: '!!str 5bdc33e6167b1475'
-  server: 196.196.149.4
-  servername: ec5a2bg.es2.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  xudp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
