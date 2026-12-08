@@ -1,5 +1,5 @@
 proxies:
-- name: 🇩🇪 德国|@ripaojiedian
+- name: 🇩🇪DE_2|2.0MB/s
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -7,30 +7,78 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_1|1.0MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-- name: 🇩🇪DE_2|1.6MB/s
-  password: ''
-  port: '443'
-  server: 63.180.250.201
+- name: 🇩🇪DE_3|3.2MB/s
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_5|2.8MB/s
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_13|1.4MB/s
+  network: tcp
+  port: '39001'
+  reality-opts:
+    public-key: 3wBQ5oS6QqWG_MJ3uDxJGUuHOSSKyLd3cLCFnVr5jx0
+    short-id: '!!str 8bdca155'
+  server: 37.114.46.218
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 953e54bf-45a9-416c-9496-ae0e352ccac6
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_14|1.6MB/s
+  network: tcp
+  port: '2425'
+  reality-opts:
+    public-key: MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o
+    short-id: '!!str 9b60d3'
+  server: areal1.greewebservices.ir
+  servername: play.googleapis.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 805176fb-9aef-4dd9-88de-ffa8d66d7b83
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_15|3.4MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: Qt68JsmV5VpQWVVkzNVXb5PgcaEFqYJyiSRLAbuASG0
+    short-id: '!!str e95d9a548e7fd7a2'
+  server: 136.148.208.116
+  servername: 2bddc3t.de31.nodegate.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: 618f55cd-951d-411e-aa0f-ef8adc64930b
+  xudp: true
+- name: 🇩🇪DE_16|2.7MB/s
+  password: 'null'
+  port: '443'
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: DE_speednode_0003
   password: None
   port: 443

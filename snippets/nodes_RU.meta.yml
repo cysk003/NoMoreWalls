@@ -1,1 +1,55 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  name: 🇷🇺RU_1|2.0MB/s
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    path: /3d1dff6cb6b2
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
+  name: 🇷🇺RU_2|1.3MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: '!!str 36042356472229fd'
+  server: 3ac64dg.msk5.hopnode.icu
+  servername: 3ac64dg.msk5.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇷🇺RU_3|1.3MB/s
+  network: xhttp
+  port: '443'
+  server: 48.102.213.255
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  xudp: true
+- name: 🇷🇺RU_4|1.8MB/s
+  port: 443
+  server: 82.147.71.46
+  skip-cert-verify: true
+  tls: true
+  type: http
