@@ -1,1 +1,51 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: api.v1.StreamService
+  name: 🇸🇪SE_1|2.8MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+    short-id: '!!str d1a124bd123d6fd6'
+  server: 88.216.130.52
+  servername: cloud.on3ok.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: sync.v1.RelayService
+  name: 🇸🇪SE_2|1.6MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: '!!str 1ffa7edc68cbee82'
+  server: 88.216.130.35
+  servername: store.shiftsforge.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇪SE_3|1.1MB/s
+  network: ws
+  port: '2087'
+  server: cdn2.misagh.my.id
+  servername: cdn2.misagh.my.id
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0da4d54c-89b4-4566-b564-dcf5e5d60777
+  ws-opts:
+    headers:
+      Host: cdn2.misagh.my.id
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true
