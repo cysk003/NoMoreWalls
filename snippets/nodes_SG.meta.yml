@@ -255,3 +255,24 @@ proxies:
   type: vless
   udp: true
   uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇸🇬SG_1|2.4MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: '!!str 52cec7b7cc6880ad'
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- name: 🇸🇬SG_2|1.3MB/s
+  password: x
+  port: 7173
+  server: by-us-fmt-5-edge-4.bringyour.com
+  tls: true
+  type: http
+  username: 06H4KQF6AM167B9D5RK750L7OAT50ICDQSR7RBE5U5ANUA066GHQLG9INS

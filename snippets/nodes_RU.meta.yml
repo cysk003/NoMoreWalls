@@ -9,46 +9,17 @@ proxies:
     headers:
       Host: vms.lifetime48.workers.dev
     path: /
-- name: 🪔74@oneclickvpnkeys
-  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
-  port: 25443
-  server: hy2.u-xo.ru
-  sni: hy2.u-xo.ru
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU_1|1.4MB/s
-  network: xhttp
-  port: '443'
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺RU_1|1.1MB/s
+  port: 443
+  reality-opts:
+    public-key: SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc
+    short-id: '!!str 5b555442d5975d6b'
+  server: ru1.japancase.site
+  servername: ru1.japancase.site
   tls: true
   type: vless
   udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇷🇺RU_2|1.5MB/s
-  network: ws
-  port: '443'
-  server: 178.170.197.156
-  servername: spetsmashlo.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 286f916f-684b-4308-8550-7f53634b6e53
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/65.0.3325.181 Safari/537.36
-    path: /media/stream/App9iDhytmdg
-  xudp: true
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
+  x-toolall-mihomo: true

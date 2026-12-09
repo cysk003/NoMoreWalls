@@ -1,18 +1,10 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇨🇭CH_1|1.7MB/s
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: '!!str c898929c408fec52'
-  server: 153.56.229.45
-  servername: e3b2d8x.ch1.h1clayd.click
+- name: 🇨🇭CH_1|2.3MB/s|R002-260618
+  port: 9443
+  server: 37.120.213.210
+  skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  xhttp-opts:
-    path: /958588e311e6
-  xudp: true
+  x-toolall-mihomo: true

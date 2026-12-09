@@ -53,3 +53,36 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇬🇧GB_2|3.0MB/s|P002-260618
+  password: None
+  port: 443
+  server: 37.120.233.50
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇬🇧GB_3|2.0MB/s|R002-260618
+  port: 9443
+  server: 84.17.50.214
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇬🇧GB_4|1.1MB/s
+  password: x
+  port: 7119
+  server: fireside.bringyour.com
+  tls: true
+  type: http
+  username: 06H2MME88LUAAU8J9C882C9QRBDF77GJ0ECD8CIGM4TSVCSVPSI4HECUSG
+- name: 🇬🇧GB_5|2.2MB/s
+  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+  port: 443
+  server: 5b33bfe4-tdups0-tf8z9r-1pr35.uk.oshuawei.com
+  tls: true
+  type: http
+  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b

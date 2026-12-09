@@ -522,14 +522,13 @@ proxies:
   uuid: d60c7a89-40d9-4f09-e8f8-591932ce79ef
   ws-opts:
     path: /8704a4ad
-- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  name: ❓Other_1|1.8MB/s
+- name: '@meliproxyy'
   obfs: salamander
   obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
   password: 2c11e026-9a44-47f4-9232-712c7a5288ce
   port: 8443
   server: 179.254.186.152
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: portal-702s5.tokmods.top
   tls: false
   type: hysteria2
@@ -539,16 +538,6 @@ proxies:
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
-  tls: false
-  type: hysteria2
-- name: 🇺🇸US-🚀@VPNine1
-  obfs: salamander
-  obfs-password: salamander
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: true
-  sni: portal-702s5.tokmods.top
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -662,40 +651,199 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇺🇸US_1|1.5MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_1|1.3MB/s
+  network: xhttp
+  port: 443
+  server: s5.fu-2.ccwu.cc
+  servername: s5.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s5.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_2|1.1MB/s
+  network: xhttp
+  port: 443
+  server: f3.w-2.de5.net
+  servername: f3.w-2.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: f3.w-2.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- name: 🇺🇸US_3|2.9MB/s
+  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+  port: 443
+  server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
+  sni: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
   tls: true
   type: http
-- alterId: '0'
+  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+- alterId: 0
   cipher: auto
   http-opts:
-    headers: {}
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
     path:
-    - /3x
-  name: 🇺🇸US_2|2.4MB/s
+    - /x
+  name: 🇺🇸US_4|1.0MB/s
   network: http
-  port: '52080'
-  server: 107.172.18.132
-  skip-cert-verify: false
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
-  xudp: true
-- name: 🇺🇸US_3|2.2MB/s
-  password: wxm83mqupmpl
-  port: '44445'
-  server: brd.superproxy.io
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: 🇺🇸US_5|1.6MB/s
+  port: 443
+  server: 149.34.248.65
   skip-cert-verify: true
+  sni: 149.34.248.65
   tls: true
   type: http
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.22.22
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
+- name: 🇺🇸US_6|1.9MB/s|K001-260618
+  password: None
+  port: 9443
+  server: 149.88.21.140
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸US_7|1.5MB/s
+  password: btydisbq7eeq
+  port: 44445
+  server: brd.superproxy.io
+  tls: true
+  type: http
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-158.46.196.55
+- name: 🇺🇸US_8|1.0MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.197
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸US_9|1.6MB/s
+  password: ''
+  port: 443
+  server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸US_10|3.9MB/s|P002-260618
+  password: None
+  port: 443
+  server: 167.88.60.242
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_11|2.5MB/s
+  password: 9p27ahf20ga4
+  port: 44445
+  server: brd.superproxy.io
+  type: http
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-185.97.0.43
+- name: 🇺🇸US_12|3.0MB/s
+  password: 17rv2wmf17q7
+  port: 44445
+  server: brd.superproxy.io
+  tls: true
+  type: http
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-46.202.48.27
+- name: 🇺🇸US_13|1.4MB/s
+  password: vrplcn1125fs
+  port: 44445
+  server: brd.superproxy.io
+  type: http
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.51.190
+- name: 🇺🇸US_14|1.8MB/s
+  password: y1b477173dui
+  port: 44445
+  server: brd.superproxy.io
+  tls: true
+  type: http
+  username: brd-customer-hl_91929227-zone-isp_proxy1-ip-178.171.35.144
+- name: 🇺🇸US_15|1.6MB/s
+  password: 7nps29zz4w79
+  port: 44445
+  server: brd.superproxy.io
+  tls: true
+  type: http
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-91.108.217.150
+- name: 🇺🇸US_16|2.4MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸US_17|3.5MB/s
+  password: None
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: ios
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_18|1.0MB/s
+  network: tcp
+  port: '38741'
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
+  xudp: true
+- name: 🇺🇸US_19|3.3MB/s
+  password: ''
+  port: '9002'
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸US_20|2.5MB/s
+  password: None
+  port: '9002'
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'

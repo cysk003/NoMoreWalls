@@ -24,3 +24,14 @@ proxies:
     headers:
       Host: misaka.cndyw.ggff.net
     path: /?ed=2560
+- name: 🇨🇦CA_1|2.8MB/s|K001-260618
+  password: None
+  port: 9443
+  server: 149.88.98.81
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
