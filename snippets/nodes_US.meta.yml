@@ -155,19 +155,12 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1|1.9MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 40.27.216.63
-  type: ss
-  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇺🇸US_2|1.1MB/s
+  name: 🇺🇸US_1|1.2MB/s
   network: tcp
-  port: 11371
-  server: 176.126.194.42
+  port: '1270'
+  server: 173.232.182.116
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -178,31 +171,8 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_3|1.1MB/s
-  network: tcp
-  port: '1270'
-  server: 176.126.194.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_4|2.1MB/s
-  port: 1270
-  server: 173.232.182.161
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_9|1.1MB/s
   port: 11371
-  server: 173.232.182.96
+  server: 173.232.182.42
   servername: xmfhlpy.com
   skip-cert-verify: true
   sni: xmfhlpy.com
@@ -212,29 +182,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_6|1.8MB/s
-  port: 11371
-  server: 173.232.182.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_7|1.3MB/s
-  port: 1270
-  server: 173.232.182.116
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_11|1.8MB/s
+  name: 🇺🇸US_4|1.1MB/s
   port: 11371
   server: 173.232.182.141
   servername: xmfhlpy.com
@@ -246,74 +194,73 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_10|1.3MB/s
+  name: 🇺🇸US_5|1.4MB/s
   port: 1270
   server: 173.232.182.134
+  servername: xmfhlpy.com
   skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_8|1.1MB/s
+  port: 11371
+  server: 173.232.182.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇺🇸US_12|1.4MB/s
-  network: raw
-  port: '52014'
+  name: 🇺🇸US_7|1.3MB/s
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 173.232.182.115
+  server: 173.232.182.34
   servername: cloudflare.com
+  skip-cert-verify: true
+  sni: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: 🇺🇸US_13|1.4MB/s
-  port: 25674
-  protocol: udp
-  server: 137.175.82.41
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_9|1.1MB/s
+  port: 1270
+  server: 173.232.182.143
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 20 Mbps
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_14|1.5MB/s
-  port: 45678
-  protocol: udp
-  server: 137.175.82.41
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_10|1.5MB/s
+  port: 11371
+  server: 173.232.182.33
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_15|1.5MB/s
-  port: 25671
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- client-fingerprint: random
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇺🇸US_16|1.0MB/s
-  network: raw
+  name: 🇺🇸US_11|1.3MB/s
+  network: tcp
   port: '52014'
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 173.232.182.133
+  server: 176.126.194.34
   servername: cloudflare.com
   tls: true
   type: vless
