@@ -1,7 +1,7 @@
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇸🇪SE_1|1.3MB/s
+  name: 🇸🇪SE_1|2.2MB/s
   network: tcp
   port: '1270'
   server: 151.247.88.89
