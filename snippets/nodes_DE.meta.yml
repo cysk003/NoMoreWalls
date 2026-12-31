@@ -1,4 +1,14 @@
 proxies:
+- name: 'Telegram@vpnjey #16'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnjeY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   name: 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
@@ -24,38 +34,27 @@ proxies:
   tls: false
   type: vless
   uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: 🇩🇪DE_4|2.8MB/s
-  network: http
-  packet-encoding: none
-  port: 80
-  server: grs3.camellora1.ir
-  servername: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_3|1.1MB/s
+- name: 🇩🇪DE_1|1.1MB/s
   password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
   username: 'null'
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_2|1.3MB/s|K001-260618
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125

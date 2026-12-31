@@ -97,7 +97,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
+- name: '@OutlineReleasedKey'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
@@ -239,7 +239,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #3'
+- name: '@OutlineReleasedKey #2'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -247,7 +247,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #3'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 209.50.228.248
@@ -255,7 +255,7 @@ proxies:
   sni: ma2.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 23.82.99.162
@@ -263,14 +263,14 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #6'
+- name: '@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
   sni: rs6.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
+- name: '@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -305,16 +305,6 @@ proxies:
   server: eu1.px.enzonic.com
   skip-cert-verify: false
   sni: eu1.px.enzonic.com
-  tls: false
-  type: hysteria2
-- name: '@meliproxyy'
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.91
-  skip-cert-verify: true
-  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
@@ -405,6 +395,15 @@ proxies:
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 🇯🇵254686 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  port: 10646
+  server: 156.231.116.252
+  sni: 156.231.116.252
   tls: false
   type: hysteria2
 - name: 'Telegram@vpnjey #8'
@@ -1151,82 +1150,18 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: '%2F'
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: 🇩🇪DE_4|2.8MB/s
-  network: http
-  packet-encoding: none
-  port: 80
-  server: grs3.camellora1.ir
-  servername: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇫🇷FR_1|1.1MB/s
-  port: 24667
+  name: 🇫🇷FR_1|1.2MB/s
+  port: 36699
   protocol: udp
-  server: 62.210.70.191
+  server: 163.172.117.163
   skip-cert-verify: true
   type: hysteria
-  udp: true
   up: 11
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇳🇱NL_1|1.3MB/s
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 95.155.131.160
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇵🇱PL_1|3.0MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: '58b281371fb21d07'
-  server: 177.202.71.170
-  servername: plcdn-a1.msemse.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  xudp: true
-- name: 🇹🇼TW_2|2.4MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: 🇧🇪BE_1|1.0MB/s
   port: 443
   server: 146.70.123.98
@@ -1235,16 +1170,28 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇩🇪DE_3|1.1MB/s
+- name: 🇩🇪DE_1|1.1MB/s
   password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
   username: 'null'
-- name: 🇺🇸US_1|1019KB/s|K001-260618
-  password: ''
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_2|1.3MB/s|K001-260618
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_1|2.6MB/s|K001-260618
   port: 443
   server: 167.88.60.242
   skip-cert-verify: true
@@ -1252,44 +1199,81 @@ proxies:
   tls: true
   type: http
   udp: true
-  username: ''
   x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇫🇷FR_2|1.1MB/s
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
+  down: '20'
+  name: 🇺🇸US_2|1.2MB/s
+  port: 35678
+  server: 204.202.24.22
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
-  up: 11 Mbps
-- name: 🇨🇿CZ_1|1.0MB/s
-  password: ''
-  port: '443'
-  server: 185.216.35.130
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇲🇰MK_1|1.1MB/s
+  port: 9443
+  server: 203.12.28.34
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- name: 🇺🇸US_3|2.4MB/s
-  password: ''
-  port: '9443'
-  server: 154.47.25.78
+- name: 🇳🇱NL_1|2.1MB/s
+  port: 9443
+  server: 149.36.51.161
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- name: 🇵🇱PL_2|1.1MB/s
-  password: ''
-  port: '443'
-  server: 37.120.156.34
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_3|1011KB/s
+  port: 35678
+  protocol: udp
+  server: 204.202.24.20
   skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_4|1.0MB/s
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.21
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_5|3.0MB/s
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
   tls: true
   type: http
-  username: ''
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
+- name: 🇺🇸US_6|3.1MB/s
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 5443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  tls: true
+  type: http
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
+- name: 🇹🇼TW_1|2.1MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: CA_speednode_0001
   port: 443
   server: 142.44.210.129
@@ -2257,6 +2241,13 @@ proxies:
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
