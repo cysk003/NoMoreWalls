@@ -35,13 +35,26 @@ proxies:
     headers:
       Host: cascade-va304.axolab.org
     path: '%2Fpilot-ws'
-- name: DK_speednode_0007
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: hellochrome_120
+  encryption: none
+  name: 🇩🇪DE_1|1.5MB/s
+  network: ws
+  port: '443'
+  server: cdn.id.supercell.com
+  servername: dm7i0711dbuto.cloudfront.net
   tls: true
-  type: http
+  type: vless
   udp: true
+  uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
+  ws-opts:
+    headers:
+      Host: dm7i0711dbuto.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.87 Safari/537.36
+    path: /f245f1863fca206ceacb5895
+  xudp: true
 - name: DE_speednode_0001
   port: 443
   server: 213.109.163.119
@@ -49,68 +62,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0004
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_5|1.1MB/s
-  network: tcp
-  port: '24443'
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: '!!str 630ef6ed156efe69'
-  server: 140.225.209.136
-  servername: cdn.onecloudstream.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_6|4.3MB/s
-  network: tcp
-  port: '24443'
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: '!!str 630ef6ed156efe69'
-  server: 140.225.209.136
-  servername: cdn.onecloudstream.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 17d461d2-2f7f-475c-95f0-668bc4ac4a9e
-  xudp: true
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_7|2.4MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 87.86.210.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
 - name: DE_speednode_0002
   port: 443
   server: 193.233.75.115
